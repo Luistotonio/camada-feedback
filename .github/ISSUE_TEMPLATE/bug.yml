@@ -1,6 +1,6 @@
 name: "Algo não funciona"
 description: "Relate um erro ou comportamento estranho."
-title: "[Bug] "
+title: "[Bug]"
 labels: ["bug"]
 body:
   - type: markdown

@@ -1,6 +1,6 @@
 name: "Tenho uma ideia"
 description: "Sugira algo novo ou uma melhoria."
-title: "[Ideia] "
+title: "[Ideia]"
 labels: ["ideia"]
 body:
   - type: markdown

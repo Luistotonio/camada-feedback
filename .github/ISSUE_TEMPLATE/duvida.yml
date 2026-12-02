@@ -1,6 +1,6 @@
 name: "Tenho uma dúvida"
 description: "Pergunte como algo funciona."
-title: "[Dúvida] "
+title: "[Dúvida]"
 labels: ["duvida"]
 body:
   - type: markdown
