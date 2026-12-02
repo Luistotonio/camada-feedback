@@ -1,0 +1,32 @@
+name: "Tenho uma ideia"
+description: "Sugira algo novo ou uma melhoria"
+title: "[Ideia] "
+labels: ["ideia"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Atenção, esta página é pública.** Não coloque senha, endereço de IP, endereço da sua casa, nomes de pessoas nem fotos da sua casa. Esta página é pública: qualquer pessoa pode ler.
+  - type: dropdown
+    id: versao
+    attributes:
+      label: Qual versão usa?
+      options:
+        - Gratuita
+        - Assinante
+    validations:
+      required: true
+  - type: textarea
+    id: descricao
+    attributes:
+      label: "Qual é a sua ideia?"
+      description: "Explique o que você gostaria de poder fazer e por quê."
+    validations:
+      required: true
+  - type: input
+    id: tela
+    attributes:
+      label: Em qual tela?
+      description: "Por exemplo: Painel, Biblioteca, Câmera, Fatiador, Ajustes."
+    validations:
+      required: false
