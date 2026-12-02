@@ -20,7 +20,7 @@ Você precisa de uma conta gratuita no GitHub.
 **Não coloque** senha, endereço de IP, endereço da sua casa, nomes de pessoas nem fotos da sua casa (nem prints que mostrem isso). Se precisar mostrar uma tela, corte ou borre esses dados antes.
 
 ## Etiquetas
-`bug`, `ideia`, `duvida` (tipo, colocadas pelo formulário) e `gratuita`, `assinante` (versão, colocadas por quem responde).
+`bug`, `ideia`, `duvida` (tipo, colocadas pelo formulário) e `gratuita`, `assinante` (versão, colocadas automaticamente conforme a sua resposta).
 
 ## Licença
 O aplicativo é proprietário (todos os direitos reservados) e não é open source. O que você escrever aqui pode ser usado pelo autor para melhorar o aplicativo.

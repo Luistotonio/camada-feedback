@@ -1,0 +1,19 @@
+name: Etiqueta da versão
+on:
+  issues:
+    types: [opened]
+permissions:
+  issues: write
+jobs:
+  etiquetar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Colocar etiqueta gratuita ou assinante
+        env:
+          GH_TOKEN: ${{ github.token }}
+          CORPO: ${{ github.event.issue.body }}
+          NUM: ${{ github.event.issue.number }}
+          REPO: ${{ github.repository }}
+        run: |
+          if printf '%s' "$CORPO" | grep -q "Assinante"; then L=assinante; else L=gratuita; fi
+          gh issue edit "$NUM" --repo "$REPO" --add-label "$L"
