@@ -1,5 +1,5 @@
 name: "Tenho uma ideia"
-description: "Sugira algo novo ou uma melhoria"
+description: "Sugira algo novo ou uma melhoria."
 title: "[Ideia] "
 labels: ["ideia"]
 body:
